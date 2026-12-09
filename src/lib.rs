@@ -1,5 +1,10 @@
 //! SigmaOS-labwc — backend-dispatch library.
+//!
+//! Plus a labwc `rc.xml` model: dependency-free XML parser and typed
+//! sections (core/theme/keyboard/mouse/applications/windowRules/output),
+//! action validation, keybind lookup, output rules.
 #![forbid(unsafe_code)]
+pub mod labwc;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
