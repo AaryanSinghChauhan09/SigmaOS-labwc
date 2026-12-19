@@ -1,6 +1,6 @@
 ---
 name: sigmaos-labwc-maintenance
-description: Maintain SigmaOS-labwc (system): labwc component
+description: "Maintain SigmaOS-labwc (system): labwc component"
 ---
 
 # SigmaOS-labwc Maintenance & Parity Skill
