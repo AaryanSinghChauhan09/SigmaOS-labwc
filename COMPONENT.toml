@@ -7,7 +7,7 @@ description = "labwc multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-labwc"]
 depends_on = []
 
 [maturity]
