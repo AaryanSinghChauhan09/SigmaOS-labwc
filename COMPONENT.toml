@@ -3,7 +3,7 @@ name = "SigmaOS-labwc"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "labwc component"
+description = "labwc multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
