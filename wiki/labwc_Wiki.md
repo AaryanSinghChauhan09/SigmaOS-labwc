@@ -4,7 +4,7 @@ labwc component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-labwc`
 - **Maturity:** Implemented
 - **Language:** rust
 
