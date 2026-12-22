@@ -1,6 +1,6 @@
 # SigmaOS-labwc
 
-- **Description:** labwc component
+- **Description:** labwc multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~888 non-empty LOC
 - **Tests:** `tests/` present
