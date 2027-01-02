@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-labwc"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_labwc" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-labwc" \
         "${STAGE}/usr/bin/sigmaos-labwc"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-labwc/copyright"
