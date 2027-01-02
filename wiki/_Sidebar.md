@@ -1,6 +1,7 @@
 ## SigmaOS-labwc
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-labwc — Development Plan
 - [labwc_Wiki](labwc_Wiki.md) — SigmaOS-labwc Component Wiki
 
 ## Fleet
